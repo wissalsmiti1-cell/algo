@@ -1,0 +1,22 @@
+ALGORITHM exercice
+VAR
+    l:=0
+    w:=0
+    v:=0
+    c:=character
+BEGIN
+  Read c 
+  WHILE (c !=len(c)) DO
+    l:=l+1
+  IF (c=" ") THEN
+    w:=w+1
+    
+  END_IF
+  IF (c=="a" or c=="o" c=="e" c=="u" c:="i" c=="y") THEN
+    v:=v+1
+  END_IF
+  END_WHILE
+  Write "lengh=", l 
+  Write "number of words=", w 
+  Write "number of vowels=", v 
+END
